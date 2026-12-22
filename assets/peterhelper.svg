@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="280" viewBox="0 0 1120 280" role="img" aria-labelledby="title description">
+  <title id="title">PeterHelper · 实时中文字幕与俄语问答</title>
+  <desc id="description">深蓝色声波穿过俄语和中文对话气泡。</desc>
+  <defs>
+    <linearGradient id="background" x2="1" y2="0.35">
+      <stop stop-color="#0e1626"/>
+      <stop offset="0.62" stop-color="#122344"/>
+      <stop offset="1" stop-color="#112c3b"/>
+    </linearGradient>
+    <radialGradient id="blue">
+      <stop stop-color="#406bfc" stop-opacity=".5"/>
+      <stop offset="1" stop-color="#406bfc" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="mint">
+      <stop stop-color="#21d4be" stop-opacity=".27"/>
+      <stop offset="1" stop-color="#21d4be" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="signal">
+      <stop stop-color="#759fff" stop-opacity=".15"/>
+      <stop offset=".25" stop-color="#80afff"/>
+      <stop offset=".78" stop-color="#68eed7"/>
+      <stop offset="1" stop-color="#68eed7" stop-opacity=".15"/>
+    </linearGradient>
+    <linearGradient id="bubble" x2=".8" y2="1">
+      <stop stop-color="#779cff"/>
+      <stop offset="1" stop-color="#325ae0"/>
+    </linearGradient>
+    <linearGradient id="reply" x2=".85" y2="1">
+      <stop stop-color="#cbffef"/>
+      <stop offset="1" stop-color="#60e4cb"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="1" fill="#d2e6ff" opacity=".14"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1120" height="280" rx="26"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1120" height="280" fill="url(#background)"/>
+    <ellipse cx="750" cy="54" rx="380" ry="252" fill="url(#blue)"/>
+    <ellipse cx="982" cy="248" rx="350" ry="195" fill="url(#mint)"/>
+    <rect x="520" width="600" height="280" fill="url(#grid)"/>
+    <g fill="none" stroke="#adf6ff" opacity=".11">
+      <circle cx="818" cy="142" r="178"/>
+      <circle cx="818" cy="142" r="218"/>
+    </g>
+    <g transform="translate(60 48)">
+      <circle r="7" fill="#ff736c"/>
+      <circle cx="24" r="7" fill="#ffca55"/>
+      <circle cx="48" r="7" fill="#53d895"/>
+    </g>
+    <text x="52" y="152" fill="#f7fbff" font-family="-apple-system, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="80" letter-spacing="-3.6">PeterHelper</text>
+    <text x="57" y="218" fill="#c1d5f7" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="32" letter-spacing="1.5">实时中文字幕与俄语问答</text>
+
+    <path d="M512 139v4 M526 137v8 M540 135v12 M554 131v20 M568 137v8 M582 123v36
+      M596 112v58 M610 124v34 M624 100v82 M638 78v126 M652 104v74 M666 118v46
+      M680 96v90 M694 110v62 M708 77v128 M722 99v84 M736 125v32 M750 118v46
+      M764 126v30 M778 132v18 M792 119v44 M806 113v56 M820 76v130 M834 92v98
+      M848 114v54 M862 123v36 M876 97v88 M890 109v64 M904 75v132 M918 91v100
+      M932 113v56 M946 100v82 M960 69v144 M974 94v94 M988 108v66 M1002 126v30
+      M1016 112v58 M1030 125v32 M1044 118v46 M1058 133v16 M1072 136v10 M1086 138v6"
+      stroke="url(#signal)" stroke-linecap="round" stroke-width="7" fill="none"/>
+    <g transform="translate(700 45) rotate(-7 80 57)">
+      <path d="M30 0H130Q160 0 160 30V81Q160 111 130 111H61L28 134V111Q0 109 0 81V30Q0 0 30 0Z" fill="url(#bubble)" stroke="#97b9ff" stroke-width="2"/>
+      <text x="80" y="75" fill="white" text-anchor="middle" font-family="Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="53" letter-spacing="-1">RU</text>
+    </g>
+    <g transform="translate(807 113) rotate(7 70 54)">
+      <path d="M27 0H113Q140 0 140 27V79Q140 105 115 106V127L83 106H27Q0 106 0 79V27Q0 0 27 0Z" fill="url(#reply)" stroke="#c1fff2" stroke-width="2"/>
+      <path d="M44 69V36H96V69 M44 64H96 M70 23V83" stroke="#113753" stroke-width="7" fill="none" stroke-linejoin="round"/>
+    </g>
+  </g>
+</svg>
